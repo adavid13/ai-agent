@@ -1,0 +1,10 @@
+__pycache__/
+chromaDB/
+chroma_db/
+src/models/
+
+*.pyc
+*.pyd
+*.pyo
+venv/
+.env
