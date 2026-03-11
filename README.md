@@ -1,6 +1,6 @@
-# Document QA Agent
+# RAG Document AI Agent
 
-An AI-powered Question & Answer agent that reads Word documents (.docx) and answers questions faithfully, with built-in hallucination detection and monitoring.
+A RAG-based, AI-powered, Question & Answer agent that reads Word documents (.docx) and answers questions faithfully, with built-in hallucination detection and monitoring.
 
 ## Features
 
